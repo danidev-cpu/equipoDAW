@@ -8,13 +8,13 @@
             @csrf
 
             <label>Nombre:</label>
-            <input type="text" name="name" value="{{ old('name') }}" required>
+            <input type="text" name="name" value="{{ old('name') }}">
             @error('name')
                 <small class="error">{{ $message }}</small>
             @enderror
 
             <label>Número:</label>
-            <input type="number" name="number" value="{{ old('number') }}" min="1" max="99" required>
+            <input type="number" name="number" value="{{ old('number') }}">
             @error('number')
                 <small class="error">{{ $message }}</small>
             @enderror
@@ -35,7 +35,7 @@
             <input type="text" name="twitch" value="{{ old('twitch') }}">
 
             <label>Foto del Jugador:</label>
-            <input type="file" name="photo" accept="image/*">
+            <input type="file" name="photo">
             @error('photo')
                 <small class="error">{{ $message }}</small>
             @enderror

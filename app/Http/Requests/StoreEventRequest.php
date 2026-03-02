@@ -21,16 +21,6 @@ class StoreEventRequest extends FormRequest
      */
     public function rules(): array
     {
-        return [
-            'name' => 'required|string|max:30',
-            'description' => 'required|string',
-            'location' => 'required|string',
-            'map' => 'nullable|string',
-            'date' => 'nullable|date',
-            'hour' => 'required|date_format:H:i',
-            'type' => 'required|in:official,exhibition,charity',
-            'tags' => 'required|string',
-            'visible' => 'nullable|boolean',
-        ];
+        return [];
     }
 }

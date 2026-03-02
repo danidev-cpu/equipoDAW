@@ -21,25 +21,11 @@ class SignupRequest extends FormRequest
      */
     public function rules(): array
     {
-        return [
-            'username' => ['required', 'string', 'unique:users,username'],
-            'name' => ['required', 'string'],
-            'email' => ['required', 'string', 'email', 'max:255', 'unique:users,email'],
-            'password' => ['required', 'string', 'confirmed'],
-        ];
+        return [];
     }
 
     public function messages(): array
     {
-        return [
-            'username.required' => 'El nombre de usuario es obligatorio.',
-            'username.unique' => 'El nombre de usuario ya está en uso.',
-            'name.required' => 'El nombre es obligatorio.',
-            'email.required' => 'El correo electrónico es obligatorio.',
-            'email.unique' => 'El correo electrónico ya está en uso.',
-            'email.email' => 'El correo electrónico debe ser una dirección válida.',
-            'password.required' => 'La contraseña es obligatoria.',
-            'password.confirmed' => 'La confirmación de la contraseña no coincide.',
-        ];
+        return [];
     }
 }
